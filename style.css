@@ -1,0 +1,175 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Hero Section */
+
+.hero{
+    width:100%;
+    height:60vh;
+    background:url("images/banner.jpg") center/cover no-repeat;
+    position:relative;
+}
+
+.overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+}
+
+.overlay h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.overlay p{
+    font-size:20px;
+}
+
+/* Contact Section */
+
+.contact{
+    padding:60px 8%;
+}
+
+.container{
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+    background:#0d6efd;
+    color:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.contact-info h2{
+    margin-bottom:25px;
+}
+
+.contact-info p{
+    margin:18px 0;
+    font-size:17px;
+}
+
+.contact-info i{
+    margin-right:12px;
+}
+
+/* Contact Form */
+
+.contact-form{
+    flex:1;
+    min-width:350px;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.contact-form h2{
+    margin-bottom:20px;
+    color:#0d6efd;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:#0d6efd;
+}
+
+.contact-form textarea{
+    resize:none;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+    border:none;
+    background:#0d6efd;
+    color:white;
+    font-size:18px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#084dbd;
+}
+
+small{
+    color:red;
+    display:block;
+    margin-top:5px;
+    margin-bottom:8px;
+}
+
+#successMessage{
+    color:green;
+    font-weight:bold;
+    text-align:center;
+    margin-top:20px;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.overlay h1{
+    font-size:36px;
+}
+
+.overlay p{
+    font-size:18px;
+}
+
+.contact{
+    padding:40px 5%;
+}
+
+}
